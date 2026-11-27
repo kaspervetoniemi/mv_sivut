@@ -13,6 +13,7 @@ const links: { label: string; page: Page }[] = [
   { label: "Yhteystiedot", page: "yhteystiedot" },
   { label: "Ajanvaraus",   page: "ajanvaraus" },
   { label: "Ryhmävalmennukset", page: "ryhmavalmennukset" },
+  { label: "Vapauta voimavarasi", page: "vapauta-voimavarasi" },
 ];
 
 export default function Footer({ navigate }: Props) {

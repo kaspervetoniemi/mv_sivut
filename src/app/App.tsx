@@ -7,9 +7,11 @@ import Hinnasto from "./pages/Hinnasto";
 import Yhteystiedot from "./pages/Yhteystiedot";
 import Ajanvaraus from "./pages/Ajanvaraus";
 import Ryhmavalmennukset from "./pages/Ryhmavalmennukset";
+import VapautaVoimavarasi from "./pages/VapautaVoimavarasi";
 import Tietosuojaseloste from "./pages/Tietosuojaseloste";
 import Nav from "./Nav";
 import Footer from "./Footer";
+import Popup from "./Popup";
 
 export type Page =
   | "home"
@@ -18,6 +20,7 @@ export type Page =
   | "yhteystiedot"
   | "ajanvaraus"
   | "ryhmavalmennukset"
+  | "vapauta-voimavarasi"
   | "tietosuojaseloste";
 
 const VALID_PAGES: Page[] = [
@@ -26,6 +29,7 @@ const VALID_PAGES: Page[] = [
   "yhteystiedot",
   "ajanvaraus",
   "ryhmavalmennukset",
+  "vapauta-voimavarasi",
   "tietosuojaseloste",
 ];
 
@@ -58,12 +62,15 @@ export default function App() {
     <div>
       <Nav page={page} navigate={navigate} />
 
+      {page !== "vapauta-voimavarasi" && <Popup navigate={navigate} />}
+
       <main className="sivu">
         {page === "home" && <Home navigate={navigate} />}
         {page === "palvelut" && <Palvelut navigate={navigate} />}
         {page === "hinnasto" && <Hinnasto navigate={navigate} />}
         {page === "yhteystiedot" && <Yhteystiedot navigate={navigate} />}
         {page === "ryhmavalmennukset" && <Ryhmavalmennukset navigate={navigate} />}
+        {page === "vapauta-voimavarasi" && <VapautaVoimavarasi navigate={navigate} />}
         {page === "ajanvaraus" && <Ajanvaraus navigate={navigate} />}
         {page === "tietosuojaseloste" && <Tietosuojaseloste navigate={navigate} />}
       </main>
