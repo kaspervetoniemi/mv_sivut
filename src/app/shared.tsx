@@ -95,14 +95,58 @@ export const koulutukset = [
   { tutkinto: "Lähihoitaja", vuosi: "2017", oppilaitos: "JEDU" }
 ];
 
-// HINNASTO (prices) 
-export const prices = [
-  { service: "Hermoratahieronta", duration: "120 min", price: "85 €" },
-  { service: "Purentalihastenhieronta", duration: "60 min", price: "55 €" },
-  { service: "Ravintovalmennus, alkukäynti", duration: "", price: "48 €" },
-  { service: "Ravintovalmennus, seurantakäynti", duration: "", price: "32,50 €" },
-  { service: "Psyykkinenvalmennus", duration: "60 min", price: "75 €" },
-  { service: "Psyykkinenvalmennus", duration: "90 min", price: "100 €" },
+// HINNASTO
+export const priceCategories = [
+  {
+    title: "Hieronnat",
+    items: [
+      { service: "Hermoratahieronta", duration: "120 min", price: "85 €" },
+      { service: "Purentalihasten hieronta", duration: "60 min", price: "55 €" },
+    ],
+  },
+  {
+    title: "Cambridge-ohjelma",
+    items: [
+      { service: "Startti", duration: "", price: "48 €" },
+      { service: "Jatkovalmennus", duration: "", price: "32,50 €" },
+    ],
+  },
+  {
+    title: "Vapauta voimavarasi -valmennus",
+    items: [
+      {
+        service: "3 kuukautta",
+        duration: "Pilottihinta voimassa toistaiseksi.",
+        price: "389 €",
+        italicDuration: true,
+      },
+    ],
+  },
+  {
+    title: "Ravintovalmennukset",
+    items: [
+      {
+        service: "Lähivalmennus: Toholampi ja Kokkola. Kannus sopimuksen mukaan.",
+        duration: "",
+        price: "",
+      },
+      {
+        service: "Valmennukset lähivalmennuksena tai etänä.",
+        duration: "",
+        price: "",
+      },
+    ],
+  },
+];
+
+export const priceNotes = [
+  {
+    title: "Ajan peruminen",
+    lines: [
+      "Peru aikasi aina hyvissä ajoin, jos tiedät, että sinulla on este.",
+      "Alle 12 tuntia ennen varattua aikaa tehdyistä peruutuksista veloitetaan 50 % palvelun hinnasta. Peruuttamattomasta ajasta veloitan täyden hinnan.",
+    ],
+  },
 ];
 
 // ASIAKASPALAUTTEET (testimonials)

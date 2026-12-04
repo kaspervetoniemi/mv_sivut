@@ -501,6 +501,11 @@ button {
   line-height: 1.7;
 }
 
+.hinta-alaotsikko {
+  font-size: 1.35rem;
+  margin-bottom: 0.25rem;
+}
+
 /* ────────────────────────────────────────
    ARVOSTELUT (karuselli)
    ──────────────────────────────────────── */
