@@ -1,6 +1,7 @@
 // @ts-nocheck
 
 import type { Page } from "./App";
+import { useCookieConsent } from "./CookieConsent";
 
 interface Props {
   navigate: (p: Page) => void;
@@ -17,6 +18,8 @@ const links: { label: string; page: Page }[] = [
 ];
 
 export default function Footer({ navigate }: Props) {
+  const { openSettings } = useCookieConsent();
+
   return (
     <footer className="footer">
       <div className="footer-sisalto">
@@ -53,7 +56,8 @@ export default function Footer({ navigate }: Props) {
               psyykkinen valmentaja
             </p>
           </div>
-{/* Column 3 — links + social */}
+
+          {/* Column 3 — links + social */}
           <div>
             <p className="footer-otsikko">Linkit</p>
             <div className="footer-linkit-some">
@@ -124,6 +128,15 @@ export default function Footer({ navigate }: Props) {
         <div className="footer-pohja">
           <p className="footer-copyright">Tmi. Maria Hannele Viitasalo | Made by Kasper Vetoniemi</p>
           <div className="footer-lait">
+            <a
+              href="#evasteasetukset"
+              onClick={(e) => {
+                e.preventDefault();
+                openSettings();
+              }}
+            >
+              Evästeasetukset
+            </a>
             <a
               href="#tietosuojaseloste"
               onClick={(e) => {

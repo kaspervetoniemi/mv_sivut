@@ -12,6 +12,7 @@ import Tietosuojaseloste from "./pages/Tietosuojaseloste";
 import Nav from "./Nav";
 import Footer from "./Footer";
 import Popup from "./Popup";
+import { CookieProvider } from "./CookieConsent";
 
 export type Page =
   | "home"
@@ -59,23 +60,25 @@ export default function App() {
   }
 
   return (
-    <div>
-      <Nav page={page} navigate={navigate} />
+    <CookieProvider>
+      <div>
+        <Nav page={page} navigate={navigate} />
 
-      {page !== "vapauta-voimavarasi" && <Popup navigate={navigate} />}
+        {page !== "vapauta-voimavarasi" && <Popup navigate={navigate} />}
 
-      <main className="sivu">
-        {page === "home" && <Home navigate={navigate} />}
-        {page === "palvelut" && <Palvelut navigate={navigate} />}
-        {page === "hinnasto" && <Hinnasto navigate={navigate} />}
-        {page === "yhteystiedot" && <Yhteystiedot navigate={navigate} />}
-        {page === "ryhmavalmennukset" && <Ryhmavalmennukset navigate={navigate} />}
-        {page === "vapauta-voimavarasi" && <VapautaVoimavarasi navigate={navigate} />}
-        {page === "ajanvaraus" && <Ajanvaraus navigate={navigate} />}
-        {page === "tietosuojaseloste" && <Tietosuojaseloste navigate={navigate} />}
-      </main>
+        <main className="sivu">
+          {page === "home" && <Home navigate={navigate} />}
+          {page === "palvelut" && <Palvelut navigate={navigate} />}
+          {page === "hinnasto" && <Hinnasto navigate={navigate} />}
+          {page === "yhteystiedot" && <Yhteystiedot navigate={navigate} />}
+          {page === "ryhmavalmennukset" && <Ryhmavalmennukset navigate={navigate} />}
+          {page === "vapauta-voimavarasi" && <VapautaVoimavarasi navigate={navigate} />}
+          {page === "ajanvaraus" && <Ajanvaraus navigate={navigate} />}
+          {page === "tietosuojaseloste" && <Tietosuojaseloste navigate={navigate} />}
+        </main>
 
-      <Footer navigate={navigate} />
-    </div>
+        <Footer navigate={navigate} />
+      </div>
+    </CookieProvider>
   );
 }
