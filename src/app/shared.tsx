@@ -5,20 +5,241 @@
 // PALVELUT OSIO 
 export const services = [
   {
-    title: "Psyykkinen valmennus",
-    shortDescription: "Mitä olet valmis tekemään, jotta saavutat unelmasi? Jos olet ikuinen painonpudottaja ja nyt tiedät, että se sama, mitä olet toistanut tai aloittanut maanantaisin, ei toimi, voi psyykkinen valmennus olla ratkaisusi. Mikään unelma tai tavoite ei ole saavutettavissa ennen kuin oikeasti tiedät, mihin pystyt ja mitä oikeasti voit arjessasi tehdä unelmasi eteen.",
-    description: "Mitä on psyykkinen valmennus?\n\nPsyykkinen valmennus auttaa ymmärtämään itseäsi ja tekemään muutoksia, jotka ovat sinulle tärkeitä. Siinä tarkastellaan, miten ajatuksesi, tunteesi ja totutut toimintatapasi vaikuttavat arkeesi. Liikkeelle lähdetään sinun perustastasi: kuka minä olen, mitä minä haluan ja miksi se on minulle tärkeää?\n\nJos esimerkiksi haluat muuttaa syömistottumuksiasi, saatat jo tietää, miten haluaisit syödä. Silti kiire, väsymys tai lohdun tarve ohjaa toimimaan vanhalla tavalla. Valmennuksessa pysähdytään tunnistamaan, mitä näissä tilanteissa tapahtuu, ja kokeillaan sinulle sopivia uusia tapoja.\n\nKeskustelujen ja käytännön harjoitusten avulla voit vahvistaa luottamusta omaan pystyvyyteesi, selkeyttää tavoitteitasi ja löytää pieniä askelia niitä kohti, tunnistaa muutosta vaikeuttavia ajatuksia ja tapoja sekä harjoitella lempeämpää suhtautumista itseesi myös vaikeina päivinä. Tavoitteena on, että ymmärryksen rinnalle syntyy toimintaa ja kokemuksia onnistumisesta.\n\n\"Minä pystyn vaikuttamaan elämääni, ja minun hyvinvointini on huolenpidon arvoinen.\"",
+    title: "Vapauta voimavarasi -valmennus",
+    shortDescription:
+      "Entä jos ensi maanantaina sinun ei tarvitsisikaan aloittaa alusta? Vapauta voimavarasi on henkilökohtainen psyykkisen valmennuksen ohjelma pysyvään elämäntapamuutokseen, jossa rakennat arkeesi sopivia hyvinvointitottumuksia ilman jatkuvaa suorittamista tai kuureja.",
+    valmennusSisalto: {
+      aloitusOtsikko:
+        "Entä jos ensi maanantaina sinun ei tarvitsisikaan aloittaa alusta?",
+      aloitusKappaleet: [
+        {
+          teksti:
+            "Oletko kyllästynyt aloittamaan elämäntapamuutoksen aina uudelleen?",
+          lihavoitu: true,
+        },
+        {
+          teksti:
+            "Tiedät kyllä, mitä sinun pitäisi tehdä. Pitäisi syödä paremmin, liikkua enemmän, nukkua riittävästi ja pitää huolta itsestäsi.",
+        },
+        {
+          teksti: "Ja olet yrittänytkin. Monta kertaa.",
+        },
+        {
+          teksti:
+            "Ehkä olet aloittanut uuden ruokavalion, innostunut liikuntahaasteesta tai päättänyt, että nyt pistät koko elämäsi kuntoon. Aluksi kaikki sujuu hyvin, kunnes tulee kiireinen työviikko, perhejuhlat, sairastuminen tai ihan tavallinen arki ja vähitellen vanhat tavat palaavat.",
+        },
+        {
+          teksti: "Sitten ajattelet taas:",
+        },
+        {
+          teksti: "Ensi maanantaina aloitan uudestaan.",
+          lihavoitu: true,
+          kursivoitu: true,
+        },
+        {
+          teksti:
+            "Mutta entä jos ongelma ei olekaan siinä, mitä teet, vaan siinä, miten ajattelet muutoksesta?",
+        },
+        {
+          teksti:
+            "Entä jos sinun ei tarvitsisikaan aloittaa enää yhtäkään kuuria? Pysyvä muutos ei vaadi täydellistä elämää, vaan se vaatii pieniä päätöksiä, jotka sopivat juuri sinun elämääsi.",
+        },
+        {
+          teksti:
+            "Vapauta voimavarasi on henkilökohtainen psyykkisen valmennuksen ohjelma, jossa opit muuttamaan ajatteluasi, rakentamaan itsellesi sopivia hyvinvointitottumuksia ja etenemään kohti tavoitteitasi ilman jatkuvaa aloittamista alusta.",
+        },
+      ],
+      tuttuakoOtsikko: "Kuulostaako tutulta?",
+      tuttuakoLista: [
+        "Aloitat elämäntapamuutoksen innolla, mutta muutaman viikon kuluttua motivaatio hiipuu.",
+        "Tiedät, mikä olisi sinulle hyväksi, mutta et saa muutoksia pysymään.",
+        "Yksi herkuttelupäivä tai väliin jäänyt liikuntakerta saa sinut tuntemaan, että olet epäonnistunut.",
+        "Huolehdit kyllä muista, mutta omat tarpeesi jäävät helposti viimeiseksi.",
+        "Olet kokeillut erilaisia ruokavalioita ja kuureja, mutta kaipaat jotain, mikä toimisi myös tavallisessa arjessa.",
+        "Huomaat olevasi itsellesi paljon ankarampi kuin kenellekään muulle.",
+      ],
+      tuttuakoLoppu: [
+        {
+          teksti: "Jos tunnistit itsesi, haluan sinun tietävän yhden asian.",
+        },
+        {
+          teksti:
+            "Sinun ei tarvitse yrittää kovempaa. Sinun kannattaa kokeilla toisenlaista tapaa.",
+          lihavoitu: true,
+        },
+      ],
+      suorittaminenOtsikko:
+        "Mitä jos voisit onnistua ilman jatkuvaa suorittamista?",
+      suorittaminenKappaleet: [
+        {
+          teksti:
+            "Kuvittele hetki arkea, jossa sinun ei tarvitse miettiä, oletko ollut tänään riittävän hyvä vaan voit syödä juhlapäivänä palan kakkua ilman syyllisyyttä. Voit jättää joskus lenkin väliin ajattelematta, että kaikki on pilalla.",
+        },
+        {
+          teksti:
+            "Voit tehdä itsellesi hyviä valintoja silloinkin, kun elämä ei mene suunnitelmien mukaan ja ennen kaikkea voit huomata, että pystyt muuttamaan tapojasi ilman jatkuvaa taistelua itsesi kanssa.",
+        },
+        {
+          teksti:
+            "Pikkuhiljaa hyvinvoinnista tulee luonteva osa elämääsi eikä erillinen projekti, joka aloitetaan joka maanantai tai aina huomenna uudestaan.",
+        },
+        {
+          teksti:
+            "Juuri tätä kohti Vapauta voimavarasi -valmennuksessa kuljetaan.",
+          lihavoitu: true,
+        },
+      ],
+      ajatusOtsikko:
+        "Muutos alkaa ajatuksistasi, ei uudesta ruokavaliosta",
+      ajatusKappaleet: [
+        {
+          teksti:
+            "Moni elämäntapamuutos alkaa listalla asioista, joita pitää tehdä. Syö tätä tai vältä tuota. Liiku näin monta kertaa viikossa.",
+        },
+        {
+          teksti: "Mutta harvemmin pysähdytään kysymään: ",
+          kursivoituLoppu:
+            "Miksi minun on niin vaikea pitää kiinni asioista, joita oikeasti haluan?",
+        },
+        {
+          teksti:
+            "Tähän kysymykseen lähdemme yhdessä etsimään vastauksia. Valmennuksessa emme pyri muuttamaan koko elämääsi yhdellä kertaa.",
+        },
+        {
+          teksti:
+            "Sen sijaan tutkimme ajatusmallejasi, tunnistamme muutosta jarruttavia uskomuksia ja rakennamme pieniä, realistisia tekoja, joita pystyt toteuttamaan omassa arjessasi.",
+        },
+        {
+          teksti:
+            "Kun opit ajattelemaan itsestäsi uudella tavalla, myös toimintasi voi alkaa muuttua.",
+          lihavoitu: true,
+        },
+      ],
+      hyodytOtsikko: "Mitä voit saada valmennuksesta?",
+      hyodytKohdat: [
+        {
+          otsikko: "1. Vapautta jatkuvasta aloittamisesta",
+          teksti:
+            "Opit rakentamaan muutosta niin, ettei yksittäinen huono päivä tarkoita palaamista lähtöruutuun.",
+        },
+        {
+          otsikko: "2. Vahvempaa luottamusta itseesi",
+          teksti:
+            "Huomaat onnistuvasi pienissä asioissa. Jokainen onnistuminen vahvistaa tunnetta siitä, että sinä pystyt tähän.",
+        },
+        {
+          otsikko: "3. Vähemmän syyllisyyttä ja ankaruutta",
+          teksti:
+            "Harjoittelet suhtautumaan itseesi lempeämmin ilman, että luovut omista tavoitteistasi.",
+        },
+        {
+          otsikko: "4. Sinulle sopivia hyvinvointitottumuksia",
+          teksti:
+            "Rakennamme arkeesi pieniä muutoksia, jotka tukevat esimerkiksi syömistä, liikkumista, unta ja palautumista.",
+        },
+        {
+          otsikko: "5. Rohkeutta asettaa itsesi tärkeäksi",
+          teksti:
+            "Opit tunnistamaan omia tarpeitasi ja tekemään valintoja myös oman hyvinvointisi puolesta.",
+        },
+        {
+          otsikko: "6. Uudenlaista suhdetta painonhallintaan",
+          teksti:
+            "Painonhallinnan ei tarvitse tarkoittaa jatkuvaa laihduttamista. Voit opetella hyvinvointia tukevia tapoja ilman äärimmäisiä sääntöjä tai kitukuureja.",
+        },
+      ],
+      kenelleOtsikko: "Kenelle valmennus sopii?",
+      kenelleAlku: [
+        {
+          teksti:
+            "Vapauta voimavarasi on suunniteltu erityisesti aikuisille naisille, jotka haluavat tehdä elämäntapamuutoksen, mutta ovat kyllästyneet jatkuvaan yrittämiseen ja uudelleen aloittamiseen.",
+        },
+        {
+          teksti: "Valmennus voi sopia sinulle, jos haluat:",
+          lihavoitu: true,
+        },
+      ],
+      kenelleLista: [
+        "löytää tasapainoisemman suhteen ruokaan ja omaan kehoosi",
+        "saada pysyvyyttä hyvinvointitottumuksiisi",
+        "vahvistaa itsetuntoasi ja uskoa omiin mahdollisuuksiisi",
+        "huolehtia itsestäsi ilman jatkuvaa syyllisyyttä",
+        "tehdä muutoksia omaan tahtiisi, omista lähtökohdistasi.",
+      ],
+      kenelleLoppu: [
+        {
+          teksti:
+            "Sinun ei tarvitse olla hyvässä kunnossa, motivoitunut joka päivä tai edes tietää tarkalleen, mistä aloittaa.",
+        },
+        {
+          teksti: "Riittää, että haluat löytää uuden suunnan.",
+          lihavoitu: true,
+        },
+      ],
+      mariaOtsikko: "Hei, olen Maria!",
+      mariaKappaleet: [
+        {
+          teksti:
+            "Olen valmentaja, ja haluan auttaa sinua löytämään sellaisen tavan huolehtia itsestäsi, joka tuntuu mahdolliselta myös tavallisessa arjessa.",
+        },
+        {
+          teksti:
+            "Olen nähnyt valmennustyössäni, miten helposti elämäntapamuutoksesta tulee loputon suoritus. Yritetään noudattaa täydellistä ruokavaliota. Yritetään tehdä kaikki oikein. Ja jos suunnitelma ei toteudukaan, ajatellaan epäonnistuneensa.",
+        },
+        {
+          teksti:
+            "Minua kiinnostaa erityisesti se, mitä tapahtuu ihmisen ajattelussa. Mitä jos sinun ei tarvitsisi enää rangaista itseäsi tekemättömistä asioista? Mitä jos oppisit huomaamaan sen, missä olet jo onnistunut?",
+        },
+        {
+          teksti:
+            "Ja mitä jos voisit vihdoin tehdä muutoksia, jotka tuntuvat omilta eivätkä ulkopuolelta määrätyiltä?",
+        },
+        {
+          teksti:
+            "Haluan auttaa sinua löytämään vastaukset näihin kysymyksiin.",
+        },
+        {
+          teksti:
+            "Sillä uskon, että jokaisella meistä on voimavaroja, joita emme vielä osaa täysin hyödyntää.",
+          lihavoitu: true,
+        },
+      ],
+      askelOtsikko: "Ota ensimmäinen askel kohti muutosta",
+      askelKappaleet: [
+        {
+          teksti:
+            "Sinun ei tarvitse tänään päättää muuttaa koko elämääsi vaan voit aloittaa yhdestä keskustelusta.",
+        },
+        {
+          teksti:
+            "Maksuttomassa tutustumiskeskustelussa pysähdymme sinun tilanteesi äärelle.",
+        },
+        {
+          teksti:
+            "Keskustelemme siitä, mitä olet jo kokeillut, mikä on tuntunut vaikealta ja millaista muutosta oikeasti toivot elämääsi. Samalla selvitämme, voisiko Vapauta voimavarasi -valmennus olla sinulle sopiva tapa edetä.",
+        },
+        {
+          teksti: "Keskustelu ei sido sinua mihinkään.",
+        },
+        {
+          teksti:
+            "Mitä jos tällä kertaa et aloittaisikaan alusta – vaan aloittaisit uudella tavalla?",
+          lihavoitu: true,
+        },
+      ],
+    },
     korttiKuva: "psyykkinenvalmennus1.webp",
     paaKuva: "psyykkinenvalmennus1.webp",
-    imgAlt: "Psyykkinen ravintovalmentaja Maria Viitasalo",
-    id: "psyykkinen" 
+    imgAlt: "Psyykkinen valmentaja Maria Viitasalo – Vapauta voimavarasi -valmennus",
+    id: "psyykkinen",
   },
   {
     title: "Hermoratahieronta",
-    shortDescription: "Hermoratahieronta on kokonaisvaltaista hierontaa päästä varpaisiin. Auttaa kehon kipu- ja särkytiloihin sekä rauhoittaa kehoa ja mieltä. Sopii vauvasta vaariin.",
+    shortDescription:
+      "Hermoratahieronta on kokonaisvaltaista hierontaa päästä varpaisiin. Auttaa kehon kipu- ja särkytiloihin sekä rauhoittaa kehoa ja mieltä. Sopii vauvasta vaariin.",
     description: `Hermoratahieronta on ihmisen kokonaisvaltaista hoitoa ja kehon ääreishermoston käsittelyä. Hoidolla kuntoutetaan ääreishermostoa toimimaan niin, että keskushermosto saadaan toimimaan tehokkaasti ja aivot tekemään tehtäväänsä.
 
-Hermoratahieronta elvyttää, puhdistaa ja kuntouttaa. Se on tehokas tukihoito perinteisen koululääketieteen rinnalla ja auttaa kehoa saavuttamaan tasapainotilan, jolloin sen puolustuskyky paranee, ravinteiden imeytyminen tehostuu, erityselinten toiminta paranee ja hormonitoiminta tasoittuu.
+Hermoratahieronta elvyttää, puhdistaa ja kuntouttaa. Se on tehokas tukihoito perinteisen koululääketeen rinnalla ja auttaa kehoa saavuttamaan tasapainotilan, jolloin sen puolustuskyky paranee, ravinteiden imeytyminen tehostuu, erityselinten toiminta paranee ja hormonitoiminta tasoittuu.
 
 Hermoratahieronnassa ei käytetä öljyjä, ja olet hoidon aikana omissa vaatteissasi (suosittelemme kevyitä housuja, pitkähihaista ohutta paitaa ja sukkia). Hieronta tehdään koko keholle päästä varpaisiin painavilla, pyörittävillä otteilla. Hoito ei ole kivuliasta, mutta voit huomata kehossasi arkoja paikkoja. Hieronta on hyvin rauhoittavaa, ja halutessasi voit vaikka nukahtaa kesken hoidon. Hoidon kesto on noin 2 tuntia, lapsilla aika voi olla lyhyempi.
 
@@ -35,7 +256,7 @@ Hermoratahieronta auttaa lihasvaivoihin, useimpiin kroonisiin sairauksiin sekä 
       "Munuaistaudit, maksavaivat ja hormonaaliset vaivat",
       "Rappeutumissairaudet",
       "Unettomuus, stressi, uupumus ja mielen vaivat",
-      "Määrittelemättömät kivut tai vaivat, joita niin sanottu koululääketiede ei ole voinut diagnosoida"
+      "Määrittelemättömät kivut tai vaivat, joita niin sanottu koululääketiede ei ole voinut diagnosoida",
     ],
     contraindicationsTitle: "Esteet ja varoajat hermoratahieronnalle:",
     contraindications: [
@@ -50,17 +271,18 @@ Hermoratahieronta auttaa lihasvaivoihin, useimpiin kroonisiin sairauksiin sekä 
       "Ohutneulanäyte: 3 viikkoa",
       "Kipsi (jos jouduttu leikkaamaan): 2 kuukautta",
       "Luomenpoisto: hoidetaan vasta tikkien poiston jälkeen",
-      "Sydämentahdistin ei ole este hoidolle"
+      "Sydämentahdistin ei ole este hoidolle",
     ],
     note: "Kerrothan aina valmentajalle, jos sinulla on suonikohjuja.",
     korttiKuva: "hermoratahieronta1.webp",
     paaKuva: "hermoratahieronta2.webp",
     imgAlt: "Hermoratahieroja Maria Viitasalo tekemässä hermoratahierontaa",
-    id: "hermoratahieronta"
+    id: "hermoratahieronta",
   },
   {
     title: "Cambridge-ohjelma",
-    shortDescription: "Yksi Suomen suosituimmista painonpudotusohjelmista! Sadat onnistumistarinat kertovat puolestaan. Saat henkilökohtaisen valmentajan, maistuvat laadukkaat ateriankorvikkeemme ja siihen rinnalle maistuvan tavallisen ruoan. Opettele heti alusta saakka viikko viikolta, mitä lautasmalli ja säännöllinen syöminen ovat. Valmentaja on tukenasi viikoittain joko lähi- tai etävalmennuksena.",
+    shortDescription:
+      "Yksi Suomen suosituimmista painonpudotusohjelmista! Sadat onnistumistarinat kertovat puolestaan. Saat henkilökohtaisen valmentajan, maistuvat laadukkaat ateriankorvikkeemme ja siihen rinnalle maistuvan tavallisen ruoan. Opettele heti alusta saakka viikko viikolta, mitä lautasmalli ja säännöllinen syöminen ovat. Valmentaja on tukenasi viikoittain joko lähi- tai etävalmennuksena.",
     description: `Cambridge-ohjelma rakentuu henkilökohtaisesta valmennuksesta, tavallisesta ruoasta ja ohjelmaan kuuluvista ateriankorvikkeista (kuten puuroista, keitoista, pirtelöistä ja patukoista). Kokonaisuus suunnitellaan aina yksilöllisesti sinun tavoitteidesi ja elämäntilanteesi mukaan.
 
 Käytännössä aloitamme nykytilanteen kartoittamisella: käymme läpi ruokailutottumuksesi, arkesi voimavarat ja mahdolliset terveydelliset rajoitteet. Tämän pohjalta valitsemme sinulle sopivan ohjelmatason, jossa tavallisen ruoan ja Cambridge-aterioiden määrät yhdistyvät fiksusti. Saat selkeät ohjeet siihen, mitä ja kuinka paljon syöt päivän aikana. Minun valmennuksessani saat valmiin ohjelman lisäksi syvällisempää tukea tapojen muuttamiseen. Tarkastelemme syömisen taustoja ja tunnistamme esimerkiksi tunteiden, stressin ja totuttujen tapojen vaikutuksia valintoihisi.
@@ -71,17 +293,19 @@ Cambridge-ohjelmaan kuuluu säännöllinen valmennus ohjelman mukaan sekä ateri
     korttiKuva: "cambridge1.webp",
     paaKuva: "cambridge2.webp",
     imgAlt: "Valikoima The 1:1 Diet by Cambridge -ohjelman tuotteita",
-    id: "cambridge" 
+    id: "cambridge",
   },
   {
     title: "Purentalihasten hieronta",
-    shortDescription: "Purentalihasten hieronta rentouttaa leuan, kasvojen ja pään alueen kireyksiä. Se helpottaa tehokkaasti esimerkiksi hampaiden narskuttelusta tai stressistä johtuvaa kipua ja jännitystä.",
-    description: "Mitä purentalihasten hieronta on?\n\nPurentalihasten hieronta on leuan, kasvojen ja pään alueen lihaksia rentouttavaa käsittelyä, jonka tavoitteena on helpottaa lihasjännitystä sekä lievittää kipua ja kireyttä. Hampaiden narskuttelu ja yhteen pureminen voivat kuormittaa purentalihaksia huomattavasti. Tämä jännitys tuntuu usein leukaperien arkuutena, leuan jäykkyytenä tai ohimoiden kireytenä. Oireet voivat korostua erityisesti aamuisin.\n\nHieronnassa käsitellään kasvojen ja ohimoiden aluetta sekä kaulaa ja niska-hartiaseutua. Tarvittaessa purentalihaksia käsitellään myös suun sisäpuolelta poskien kautta, mutta tämä tehdään aina täysin sinun suostumuksellasi. Suun sisäpuolisessa käsittelyssä käytetään hygieniasyistä suojakäsineitä. Käsittely etenee aina rauhallisesti ja yksilöllisesti sinun tuntemuksiasi kuunnellen. Hoidon kesto on 60 minuuttia.\n\nHuomioithan, että pitkittynyt leukakipu, leuan lukkiutuminen tai suun avautumisen rajoittuminen edellyttävät aina ensin hammaslääkärin arviota.",
+    shortDescription:
+      "Purentalihasten hieronta rentouttaa leuan, kasvojen ja pään alueen kireyksiä. Se helpottaa tehokkaasti esimerkiksi hampaiden narskuttelusta tai stressistä johtuvaa kipua ja jännitystä.",
+    description:
+      "Mitä purentalihasten hieronta on?\n\nPurentalihasten hieronta on leuan, kasvojen ja pään alueen lihaksia rentouttavaa käsittelyä, jonka tavoitteena on helpottaa lihasjännitystä sekä lievittää kipua ja kireyttä. Hampaiden narskuttelu ja yhteen pureminen voivat kuormittaa purentalihaksia huomattavasti. Tämä jännitys tuntuu usein leukaperien arkuutena, leuan jäykkyytenä tai ohimoiden kireytenä. Oireet voivat korostua erityisesti aamuisin.\n\nHieronnassa käsitellään kasvojen ja ohimoiden aluetta sekä kaulaa ja niska-hartiaseutua. Tarvittaessa purentalihaksia käsitellään myös suun sisäpuolelta poskien kautta, mutta tämä tehdään aina täysin sinun suostumuksellasi. Suun sisäpuolisessa käsittelyssä käytetään hygieniasyistä suojakäsineitä. Käsittely etenee aina rauhallisesti ja yksilöllisesti sinun tuntemuksiasi kuunnellen. Hoidon kesto on 60 minuuttia.\n\nHuomioithan, että pitkittynyt leukakipu, leuan lukkiutuminen tai suun avautumisen rajoittuminen edellyttävät aina ensin hammaslääkärin arviota.",
     korttiKuva: "purentalihashieronta1.webp",
     paaKuva: "purentalihashieronta1.webp",
     imgAlt: "Maria Viitasalo tekemässä purentalihashierontaa",
-    id: "purentalihas" 
-  }
+    id: "purentalihas",
+  },
 ];
 
 // MINUSTA KOHDAN KOULUTUKSET

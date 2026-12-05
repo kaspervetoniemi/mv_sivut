@@ -8,13 +8,12 @@ interface Props {
 }
 
 const links: { label: string; page: Page }[] = [
-  { label: "Etusivu",      page: "home" },
-  { label: "Palvelut",     page: "palvelut" },
-  { label: "Hinnasto",     page: "hinnasto" },
-  { label: "Yhteystiedot", page: "yhteystiedot" },
-  { label: "Ajanvaraus",   page: "ajanvaraus" },
+  { label: "Etusivu",            page: "home" },
+  { label: "Palvelut",           page: "palvelut" },
+  { label: "Hinnasto",           page: "hinnasto" },
+  { label: "Yhteystiedot",       page: "yhteystiedot" },
+  { label: "Ajanvaraus",         page: "ajanvaraus" },
   { label: "Ryhmävalmennukset", page: "ryhmavalmennukset" },
-  { label: "Vapauta voimavarasi", page: "vapauta-voimavarasi" },
 ];
 
 export default function Footer({ navigate }: Props) {

@@ -890,8 +890,9 @@ button {
   gap: 2.5rem;
 }
 
-.palvelu-lohko .palvelu-alaotsikko {
+.palvelu-lohko .otsikko.palvelu-alaotsikko {
   font-size: 1.3rem;
+  line-height: 1.35;
   margin-bottom: 0.85rem;
 }
 
@@ -916,6 +917,44 @@ button {
 
 .palvelu-toiminnot {
   margin-top: 2rem;
+}
+
+/* Vapauta voimavarasi -valmennuksen osiot ja numeroidut kohdat */
+.valmennus-osio {
+  margin-top: 2.5rem;
+}
+
+.valmennus-kappale {
+  margin-bottom: 0.85rem;
+}
+
+.valmennus-kappale:last-child {
+  margin-bottom: 0;
+}
+
+.valmennus-lista {
+  margin-bottom: 1rem;
+}
+
+.valmennus-hyodyt-sarakkeet {
+  margin-top: 0.5rem;
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.valmennus-hyoty-kohta {
+  margin-bottom: 1.25rem;
+}
+
+.valmennus-hyoty-kohta:last-child {
+  margin-bottom: 0;
+}
+
+.palvelu-lohko .otsikko.valmennus-hyoty-otsikko {
+  font-size: 1.05rem;
+  line-height: 1.4;
+  margin-bottom: 0.3rem;
+  color: #3d2c2c;
 }
 
 /* ────────────────────────────────────────
