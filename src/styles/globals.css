@@ -1208,11 +1208,68 @@ button {
   color: #3d2c2c;
 }
 
+.popup-lomake {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.popup-syote {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(97, 62, 62, 0.28);
+  background: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.92rem;
+  color: #3d2c2c;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.popup-syote::placeholder {
+  color: var(--harmaa);
+  opacity: 0.8;
+}
+
+.popup-syote:focus {
+  border-color: #613e3e;
+  box-shadow: 0 0 0 3px rgba(97, 62, 62, 0.12);
+}
+
+.popup-virhe {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #a63a3a;
+  text-align: center;
+}
+
+.popup-tietosuoja {
+  margin: 0.1rem 0 0;
+  font-size: 0.76rem;
+  color: var(--harmaa);
+  line-height: 1.45;
+  text-align: center;
+}
+
+.popup-tietosuoja a {
+  color: #613e3e;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .popup-napit {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
   margin-top: 1.5rem;
+}
+
+.popup-lomake .popup-napit {
+  margin-top: 0.35rem;
 }
 
 .popup-nappi-roosa,
@@ -1243,6 +1300,11 @@ button {
 
 .popup-nappi-roosa:hover {
   opacity: 0.85;
+}
+
+.popup-nappi-roosa:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }
 
 .popup-nappi-reuna {

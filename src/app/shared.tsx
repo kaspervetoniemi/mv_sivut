@@ -429,14 +429,13 @@ export const ryhmavalmennukset: RyhmavalmennusItem[] = [
 export const etusivuPopup = {
   aktiivinen: true,
   viiveMs: 4000,
-  otsikko: "Testi popup-otsikko",
+  otsikko: "Tilaa uutiskirje",
   teksti:
-    "Tähän päivitetään tarkempi esittelyteksti",
-  lueLisaaTeksti: "Lue lisää→",
-  valmennuksenNimi: "palvelun nimi?",
-  valintaruutuTeksti: "Ilmoittaudun mukaan palveluun?",
-  nappiTeksti: "Lähetä ilmoittautuminen",
-  kiitosTeksti: "Kiitos ilmoittautumisestasi! Olen sinuun yhteydessä pian.",
-  suljeKokonaanTeksti: "Sulje ilmoitus kokonaan",
-  lomakeUrl: "",
+    "Liity sähköpostilistalle ja saat ensimmäisenä tiedon tulevista valmennuksista, vapaista ajoista sekä käytännön vinkeistä hyvinvointiin.",
+  paikkaTeksti: "Sähköpostiosoitteesi",
+  nappiTeksti: "Tilaa uutiskirje",
+  kiitosTeksti:
+    "Kiitos tilauksestasi! Tarkista vielä sähköpostisi mahdollista vahvistusviestiä varten.",
+  lomakeUrl:
+    "https://assets.mailerlite.com/jsonp/2818466/forms/204942156154013298/subscribe",
 };

@@ -2,13 +2,26 @@
 
 import { useState, useEffect } from "react";
 import { etusivuPopup } from "./shared";
+import type { Page } from "./App";
 
-export default function Popup({ navigate }) {
+interface Props {
+  navigate?: (p: Page) => void;
+}
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export default function Popup({ navigate }: Props) {
   const [tila, setTila] = useState("piilossa");
   const [sulkeutuu, setSulkeutuu] = useState(false);
+  const [sahkoposti, setSahkoposti] = useState("");
+  const [lahetetaan, setLahetetaan] = useState(false);
+  const [tilattu, setTilattu] = useState(false);
+  const [virhe, setVirhe] = useState("");
 
   useEffect(() => {
-    if (etusivuPopup && etusivuPopup.aktiivinen === false) return;
+    if (etusivuPopup?.aktiivinen === false) return;
+
+    if (localStorage.getItem("mv_uutiskirje_tilattu") === "1") return;
 
     const tallennettuTila = sessionStorage.getItem("etusivuPopupTila");
     if (tallennettuTila === "pienennetty") {
@@ -25,7 +38,7 @@ export default function Popup({ navigate }) {
 
   useEffect(() => {
     if (tila !== "auki") return;
-    const handleKeyDown = (e) => {
+    const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") pienennaPopup();
     };
     window.addEventListener("keydown", handleKeyDown);
@@ -48,10 +61,54 @@ export default function Popup({ navigate }) {
     }, 320);
   }
 
-  function siirrySivulle(kohde) {
-    sessionStorage.setItem("etusivuPopupTila", "pienennetty");
-    setTila("pienennetty");
-    if (navigate) navigate(kohde);
+  function avaaTietosuoja(e: React.MouseEvent) {
+    e.preventDefault();
+    pienennaPopup();
+    if (navigate) navigate("tietosuojaseloste");
+  }
+
+  async function kasitteleTilaus(e: React.FormEvent) {
+    e.preventDefault();
+    setVirhe("");
+
+    const osoite = sahkoposti.trim();
+    if (!EMAIL_REGEX.test(osoite)) {
+      setVirhe("Tarkista, että sähköpostiosoite on oikeassa muodossa.");
+      return;
+    }
+
+    setLahetetaan(true);
+    try {
+      const kohdeUrl = etusivuPopup?.lomakeUrl?.trim();
+      if (kohdeUrl) {
+        const lomakeData = new URLSearchParams();
+        lomakeData.append("fields[email]", osoite);
+        lomakeData.append("ml-submit", "1");
+        lomakeData.append("anticsrf", "true");
+
+        const res = await fetch(kohdeUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            Accept: "application/json",
+          },
+          body: lomakeData.toString(),
+        });
+
+        const data = await res.json();
+        if (!res.ok || data?.success === false) {
+          throw new Error("MailerLite hylkäsi tilauksen");
+        }
+      }
+
+      localStorage.setItem("mv_uutiskirje_tilattu", "1");
+      setTilattu(true);
+      setSahkoposti("");
+    } catch {
+      setVirhe("Tilaus epäonnistui hetkellisesti. Yritä pian uudelleen.");
+    } finally {
+      setLahetetaan(false);
+    }
   }
 
   if (tila === "piilossa") return null;
@@ -64,8 +121,8 @@ export default function Popup({ navigate }) {
           type="button"
           className="popup-kieleke"
           onClick={avaaPopup}
-          aria-label="Avaa Vapauta voimavarasi -ilmoitus"
-          title="Vapauta voimavarasi"
+          aria-label="Tilaa uutiskirje"
+          title="Tilaa uutiskirje"
         >
           <svg
             width="22"
@@ -78,10 +135,8 @@ export default function Popup({ navigate }) {
             strokeLinejoin="round"
             aria-hidden="true"
           >
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-            <circle cx="9" cy="7" r="4" />
-            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
           </svg>
         </button>
       </div>
@@ -108,35 +163,68 @@ export default function Popup({ navigate }) {
           ✕
         </button>
 
-        <h2 className="otsikko popup-otsikko">Vapauta voimavarasi</h2>
+        <h2 className="otsikko popup-otsikko">
+          {etusivuPopup?.otsikko || "Tilaa uutiskirje"}
+        </h2>
 
-        <p className="popup-teksti">
-          <strong>Entä jos ensi maanantaina sinun ei tarvitsisikaan aloittaa alusta?</strong>
-        </p>
+        {tilattu ? (
+          <div>
+            <p className="popup-teksti">
+              {etusivuPopup?.kiitosTeksti ||
+                "Kiitos tilauksestasi! Tarkista vielä sähköpostisi mahdollista vahvistusviestiä varten."}
+            </p>
+            <div className="popup-napit">
+              <button
+                type="button"
+                className="popup-nappi-roosa"
+                onClick={pienennaPopup}
+              >
+                Sulje
+              </button>
+            </div>
+          </div>
+        ) : (
+          <>
+            <p className="popup-teksti">
+              {etusivuPopup?.teksti ||
+                "Liity sähköpostilistalle ja saat ensimmäisenä tiedon tulevista valmennuksista, vapaista ajoista sekä käytännön vinkeistä hyvinvointiin."}
+            </p>
 
-        <p className="popup-teksti">
-          Vapauta voimavarasi on henkilökohtainen psyykkisen valmennuksen ohjelma,
-          jossa opit muuttamaan ajatteluasi ja rakentamaan arkeesi sopivia
-          hyvinvointitottumuksia ilman jatkuvia kuureja tai suorittamista.
-        </p>
+            <form onSubmit={kasitteleTilaus} className="popup-lomake" noValidate>
+              <input
+                type="email"
+                value={sahkoposti}
+                onChange={(e) => setSahkoposti(e.target.value)}
+                placeholder={etusivuPopup?.paikkaTeksti || "Sähköpostiosoitteesi"}
+                aria-label="Sähköpostiosoitteesi"
+                className="popup-syote"
+                required
+              />
 
-       <div className="popup-napit">
-          <button
-            type="button"
-            className="popup-nappi-roosa"
-            onClick={() => siirrySivulle("ajanvaraus")}
-          >
-            Varaa maksuton tutustumiskeskustelu
-          </button>
+              {virhe && <p className="popup-virhe">{virhe}</p>}
 
-          <button
-            type="button"
-            className="popup-nappi-reuna"
-            onClick={() => siirrySivulle("vapauta-voimavarasi")}
-          >
-            Lue lisää
-          </button>
-        </div>
+              <p className="popup-tietosuoja">
+                Tilaamalla hyväksyt{" "}
+                <a href="#tietosuojaseloste" onClick={avaaTietosuoja}>
+                  tietosuojaselosteen
+                </a>{" "}
+                mukaisen henkilötietojen käsittelyn.
+              </p>
+
+              <div className="popup-napit">
+                <button
+                  type="submit"
+                  className="popup-nappi-roosa"
+                  disabled={lahetetaan}
+                >
+                  {lahetetaan
+                    ? "Liitytään..."
+                    : etusivuPopup?.nappiTeksti || "Tilaa uutiskirje"}
+                </button>
+              </div>
+            </form>
+          </>
+        )}
       </div>
     </div>
   );
