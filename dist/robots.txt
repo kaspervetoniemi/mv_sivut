@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mariaviitasalo.fi/sitemap.xml
