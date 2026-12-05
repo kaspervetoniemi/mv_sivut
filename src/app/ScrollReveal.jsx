@@ -9,10 +9,13 @@ export default function ScrollReveal({ children }) {
       ([entry]) => {
         if (entry.isIntersecting) {
           setNakyvissa(true);
-          observer.unobserve(entry.target); // Animaatio toistuu vain kerran
+          observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.15 } // Elementti ilmestyy, kun 15% siitä on näkyvissä
+      {
+        threshold: 0,
+        rootMargin: "0px 0px -40px 0px",
+      }
     );
 
     if (ref.current) observer.observe(ref.current);
