@@ -176,34 +176,6 @@ export const services = [
           lihavoitu: true,
         },
       ],
-      mariaOtsikko: "Hei, olen Maria!",
-      mariaKappaleet: [
-        {
-          teksti:
-            "Olen valmentaja, ja haluan auttaa sinua löytämään sellaisen tavan huolehtia itsestäsi, joka tuntuu mahdolliselta myös tavallisessa arjessa.",
-        },
-        {
-          teksti:
-            "Olen nähnyt valmennustyössäni, miten helposti elämäntapamuutoksesta tulee loputon suoritus. Yritetään noudattaa täydellistä ruokavaliota. Yritetään tehdä kaikki oikein. Ja jos suunnitelma ei toteudukaan, ajatellaan epäonnistuneensa.",
-        },
-        {
-          teksti:
-            "Minua kiinnostaa erityisesti se, mitä tapahtuu ihmisen ajattelussa. Mitä jos sinun ei tarvitsisi enää rangaista itseäsi tekemättömistä asioista? Mitä jos oppisit huomaamaan sen, missä olet jo onnistunut?",
-        },
-        {
-          teksti:
-            "Ja mitä jos voisit vihdoin tehdä muutoksia, jotka tuntuvat omilta eivätkä ulkopuolelta määrätyiltä?",
-        },
-        {
-          teksti:
-            "Haluan auttaa sinua löytämään vastaukset näihin kysymyksiin.",
-        },
-        {
-          teksti:
-            "Sillä uskon, että jokaisella meistä on voimavaroja, joita emme vielä osaa täysin hyödyntää.",
-          lihavoitu: true,
-        },
-      ],
       askelOtsikko: "Ota ensimmäinen askel kohti muutosta",
       askelKappaleet: [
         {
@@ -239,7 +211,7 @@ export const services = [
       "Hermoratahieronta on kokonaisvaltaista hierontaa päästä varpaisiin. Auttaa kehon kipu- ja särkytiloihin sekä rauhoittaa kehoa ja mieltä. Sopii vauvasta vaariin.",
     description: `Hermoratahieronta on ihmisen kokonaisvaltaista hoitoa ja kehon ääreishermoston käsittelyä. Hoidolla kuntoutetaan ääreishermostoa toimimaan niin, että keskushermosto saadaan toimimaan tehokkaasti ja aivot tekemään tehtäväänsä.
 
-Hermoratahieronta elvyttää, puhdistaa ja kuntouttaa. Se on tehokas tukihoito perinteisen koululääketeen rinnalla ja auttaa kehoa saavuttamaan tasapainotilan, jolloin sen puolustuskyky paranee, ravinteiden imeytyminen tehostuu, erityselinten toiminta paranee ja hormonitoiminta tasoittuu.
+Hermoratahieronta elvyttää, puhdistaa ja kuntouttaa. Se on tehokas tukihoito perinteisen koululääketieteen rinnalla ja auttaa kehoa saavuttamaan tasapainotilan, jolloin sen puolustuskyky paranee, ravinteiden imeytyminen tehostuu, erityselinten toiminta paranee ja hormonitoiminta tasoittuu.
 
 Hermoratahieronnassa ei käytetä öljyjä, ja olet hoidon aikana omissa vaatteissasi (suosittelemme kevyitä housuja, pitkähihaista ohutta paitaa ja sukkia). Hieronta tehdään koko keholle päästä varpaisiin painavilla, pyörittävillä otteilla. Hoito ei ole kivuliasta, mutta voit huomata kehossasi arkoja paikkoja. Hieronta on hyvin rauhoittavaa, ja halutessasi voit vaikka nukahtaa kesken hoidon. Hoidon kesto on noin 2 tuntia, lapsilla aika voi olla lyhyempi.
 

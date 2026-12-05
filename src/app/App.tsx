@@ -12,6 +12,7 @@ import Nav from "./Nav";
 import Footer from "./Footer";
 import Popup from "./Popup";
 import { CookieProvider } from "./CookieConsent";
+import { alustaAnalytics, lahetaSivunNaytto } from "./analytics";
 
 export type Page =
   | "home"

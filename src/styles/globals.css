@@ -865,14 +865,6 @@ button {
 /* ────────────────────────────────────────
    PALVELUT SIVUN SISÄLLÖT
    ──────────────────────────────────────── */
-.palvelu-lohko {
-  margin-bottom: 5rem;
-}
-
-.palvelu-lohko--viimeinen {
-  margin-bottom: 0;
-}
-
 .palvelu-lohko .otsikko {
   margin-bottom: 1.25rem;
 }
@@ -885,9 +877,9 @@ button {
 }
 
 .palvelu-lisatiedot {
-  margin-top: 2.5rem;
+  margin-top: 3rem;
   align-items: start;
-  gap: 2.5rem;
+  gap: 3rem;
 }
 
 .palvelu-lohko .otsikko.palvelu-alaotsikko {
@@ -921,7 +913,7 @@ button {
 
 /* Vapauta voimavarasi -valmennuksen osiot ja numeroidut kohdat */
 .valmennus-osio {
-  margin-top: 2.5rem;
+  margin-top: 3rem;
 }
 
 .valmennus-kappale {
@@ -939,7 +931,7 @@ button {
 .valmennus-hyodyt-sarakkeet {
   margin-top: 0.5rem;
   align-items: start;
-  gap: 2.5rem;
+  gap: 3rem;
 }
 
 .valmennus-hyoty-kohta {
@@ -955,6 +947,10 @@ button {
   line-height: 1.4;
   margin-bottom: 0.3rem;
   color: #3d2c2c;
+}
+
+.valmennus-lopetus {
+  max-width: 48rem;
 }
 
 /* ────────────────────────────────────────
